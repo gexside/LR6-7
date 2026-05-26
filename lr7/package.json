@@ -1,0 +1,21 @@
+{
+  "name": "pr07-3d-data-visualization",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "vite build",
+    "preview": "vite preview --host 127.0.0.1"
+  },
+  "dependencies": {
+    "@vitejs/plugin-vue": "^5.2.1",
+    "chart.js": "^4.4.7",
+    "pinia": "^2.3.0",
+    "three": "^0.172.0",
+    "vite": "^6.0.5",
+    "vue": "^3.5.13",
+    "vue-chartjs": "^5.3.2"
+  },
+  "devDependencies": {}
+}
